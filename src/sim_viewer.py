@@ -1,14 +1,9 @@
 import pygame
-from pygame.font import Font
-from pygame.time import Clock
 import pymunk
 import pymunk.pygame_util
 
 from sim import Sim
-
-WIDTH = 600
-HEIGHT = 600
-
+from config import ScreenConfig
 class SimViewer:
     _sim: Sim
     _running: bool
@@ -20,7 +15,7 @@ class SimViewer:
         pygame.init()
 
         self._screen = pygame.display.set_mode(
-            (WIDTH, HEIGHT)
+            (ScreenConfig.width, ScreenConfig.height)
         )
 
         pygame.display.set_caption("Inverted pendulum")
