@@ -9,6 +9,7 @@ class ChariotConfig:
     wheel_mass: float = 2
     wheel_radius: float = 12
     wheel_friction: float = 1
+    wheel_acceleration_per_second: float = 100
 
 @dataclass
 class PhysicsConfig:
