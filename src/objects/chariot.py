@@ -1,7 +1,7 @@
 from pymunk import Body, Space, moment_for_box, Poly
 from config import ChariotConfig
-from pendulum import Pendulum
-from wheel import Wheel
+from objects.pendulum import Pendulum
+from objects.wheel import Wheel
 
 class Chariot:
     _chassis: Body

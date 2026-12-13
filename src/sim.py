@@ -1,5 +1,5 @@
 from pymunk import Space, Segment
-from chariot import Chariot
+from objects.chariot import Chariot
 from config import PhysicsConfig, ScreenConfig
 
 class Sim:
