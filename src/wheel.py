@@ -8,6 +8,8 @@ class Wheel:
     _target_velocity: float
     
     def __init__(self, space: Space, chassis: Body, is_left: bool):
+        self._target_velocity = 0
+        
         mass = ChariotConfig.wheel_mass
         radius = ChariotConfig.wheel_radius
         moment = moment_for_circle(mass, 0, radius)

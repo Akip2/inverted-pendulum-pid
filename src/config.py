@@ -12,6 +12,11 @@ class ChariotConfig:
     wheel_acceleration_per_second: float = 100
 
 @dataclass
+class PendulumConfig:
+    mass: float = 10
+    size: tuple = (10, 200)
+
+@dataclass
 class PhysicsConfig:
     gravity: tuple = (0, -981)
     floor_friction: float = 1

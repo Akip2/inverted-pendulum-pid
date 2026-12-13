@@ -1,11 +1,14 @@
 from pymunk import Body, Space, moment_for_box, Poly
 from config import ChariotConfig
+from pendulum import Pendulum
 from wheel import Wheel
 
 class Chariot:
+    _chassis: Body
+
     _left_wheel: Wheel
     _right_wheel: Wheel
-    _chassis: Body
+    _pendulum: Pendulum
 
     def __init__(self, space: Space):
         self._space = space
@@ -14,6 +17,7 @@ class Chariot:
         
         self._left_wheel.set_target_velocity(-20)
         self._right_wheel.set_target_velocity(-20)
+        self._pendulum = Pendulum(space, self._chassis)
 
     def _setup_chassis(self, space: Space):
         mass = ChariotConfig.chassis_mass
