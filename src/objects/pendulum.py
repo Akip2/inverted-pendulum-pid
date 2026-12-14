@@ -25,7 +25,9 @@ class Pendulum:
 
         joint_position = (self._body.position.x, self._body.position.y - (size[1] / 2))
         joint = PivotJoint(chassis, self._body, joint_position)
+
+        self._body.angle = -0.5
         space.add(self._body, shape, joint)
 
-    def get_orientation(self):
-        print(self._body.angle)
+    def get_error(self):
+        return 0 - self._body.angle
